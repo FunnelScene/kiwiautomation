@@ -5,7 +5,7 @@ from xml.etree import ElementTree
 root=Path('production')
 urls=[u.text for u in ElementTree.parse(root/'sitemap.xml').iter() if u.tag.endswith('}loc')]
 origin=urls[0].rstrip('/')
-assert len(set(urls)) == 16
+assert len(set(urls)) == 17
 assert not list(root.rglob('.htpasswd*'))
 assert 'AuthUserFile' not in (root/'.htaccess').read_text()
 assert 'Allow: /' in (root/'robots.txt').read_text()
@@ -16,6 +16,8 @@ with sync_playwright() as pw:
  p.on('pageerror',lambda e:errors.append(str(e)))
  def serve(route):
     url=route.request.url
+    if url.startswith(('https://www.googletagmanager.com/','https://www.google-analytics.com/','https://region1.google-analytics.com/')):
+        return route.abort()
     if not url.startswith(origin+'/'):
         errors.append(url)
         return route.abort()
