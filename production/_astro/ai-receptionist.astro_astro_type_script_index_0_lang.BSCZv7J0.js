@@ -1,0 +1,1 @@
+import{r,m as i,v as u}from"./estimate.DmwrRy4e.js";const n=document.querySelector("#voice"),t=n.querySelector("input");n.hidden=!1;function o(){const e=r(t.value,!0);t.setAttribute("aria-invalid",String(e===null)),n.querySelector("strong").textContent=e===null?"Enter whole minutes from 0 to 999,999,999.":"Example total: "+i(u(e))}t.oninput=o;o();

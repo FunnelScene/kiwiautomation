@@ -1,0 +1,1 @@
+const r=document.getElementById("filters");if(r){r.hidden=!1;const l=r.querySelectorAll("button");l.forEach((t,n)=>t.onclick=()=>{l.forEach(e=>e.setAttribute("aria-pressed",String(t===e))),document.querySelectorAll("[data-roles]").forEach(e=>e.hidden=n!==0&&!e.dataset.roles.includes(t.innerText.split(" ")[0]))})}

@@ -1,0 +1,93 @@
+# NZ enquiry handover
+
+Fictional rehearsal | Account: _____ | Date: _____ | Reviewer: _____
+
+1. Name the lead owner and backup. Show how each sees the queue.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+2. Set Pacific/Auckland, opening hours, weekends and public holiday exceptions.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+3. Agree service suburbs, callback wording and who handles an out-of-area request.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+4. Check response permission and keep marketing choices separate.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+5. Test a Rototuna submission. Confirm one job, one owner and a due time.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+6. Repeat the submission. Keep a genuinely different job separate.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+7. Try Friday at 5.01 pm. Confirm the next staffed opening and test a Monday holiday.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+8. Record sender, delivery time, parts, reply destination and staff notification.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+9. Test opt-out suppression, including queued messages.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+10. Book before a reminder, then cancel. Check the queue after both events.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+11. Verify each staff role and revoke the temporary tester’s access.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+12. Simulate failed delivery and a failed notification. Prove the backup gets the overdue task.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+13. Record owner acceptance, unresolved issues and a retest date.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+14. Practise rollback. Pause triggers, clear test sends and restore the previous route.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______
+
+15. Agree exit, export, retention and transfer responsibility in writing.
+
+   [ ] Pass  [ ] Fail  [ ] Not applicable
+
+   Evidence: ______  Issue owner: ______  Retest: ______

@@ -1,0 +1,10 @@
+Fictional case,Action,Expected,Pass Fail or Not applicable,Evidence,Issue owner,Retest date
+Friday quote,Submit Rototuna enquiry at 4.55 pm,One assigned job,,,,
+Duplicate,Repeat same enquiry,No second confirmation,,,,
+Different property,Use same contact for second job,Two distinct jobs,,,,
+Holiday,Submit after close before Monday holiday,Tuesday opening if staffed,,,,
+Failed text,Simulate delivery failure,Manual task then overdue escalation,,,,
+Opt-out,Rehearse permission withdrawal,Queued texts suppressed,,,,
+Booking,Book before 8.30 am reminder,No quote nudge,,,,
+Cancellation,Cancel test appointment,Human review,,,,
+Rollback,Restore test routing,Original path works,,,,

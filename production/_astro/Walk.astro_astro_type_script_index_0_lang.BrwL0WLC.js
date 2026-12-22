@@ -1,0 +1,1 @@
+const r=document.querySelector(".walk");r.querySelector(".switch").hidden=!1;r.querySelectorAll("button").forEach(e=>e.onclick=()=>{const o=e.getAttribute("aria-pressed")==="true"?0:Number(e.dataset.mode);r.querySelectorAll("ol").forEach((t,l)=>t.hidden=l!==o),r.querySelectorAll("button[aria-pressed]").forEach(t=>t.setAttribute("aria-pressed",String(t===e&&o!==0)))});

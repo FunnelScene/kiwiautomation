@@ -1,0 +1,14 @@
+# Keep local handoff files, deployment settings and private review data out of Git.
+/*
+!/.gitignore
+!/README.md
+!/production/
+!/test_release.py
+!/check_launch.py
+.DS_Store
+.env*
+.htpasswd*
+*.zip
+*.pem
+*.key
+__pycache__/
